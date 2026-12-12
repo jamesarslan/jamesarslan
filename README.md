@@ -27,11 +27,39 @@ I fine-tuned **Qwen4-35B-A3B** for tool use and tested it on my [RTX 5090 setup]
 - [**Pi Agent**](https://jamesarslan.com/qwen4-pi-agent) is the [recommended local model for Eva](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/recommended-local-model.md). Try a [standalone GGUF](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF) or load the [LoRA adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA).
 - [**FreeHand LoRA**](https://jamesarslan.com/qwen4-freehand-agent) targets Microsoft’s shell-based coding agent. In 89 of 96 paired runs, Qwen4 with [my adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA) ran faster than the base model.
 
-## Six apps you can self-host
+## Ten apps you can self-host
 
-Try the demos in your browser or host them yourself. Eonwild and Photonfall run Rust through WebAssembly. The other four apps include a Rust server with SQLite storage.
+Try them in your browser without an account. Six run on any static host, including two simulations built with Rust and WebAssembly. The other four include a Rust server with SQLite for private storage.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/rigarcade/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/rigarcade/main/docs/preview.webp" alt="Try Rigarcade in your browser"></a>
+      <br><strong>Rigarcade</strong><br>
+      Rank your collection and match players to gaming devices.<br>
+      <a href="https://jamesarslan.com/fun/rigarcade/">Demo</a> · <a href="https://github.com/jamesarslan/rigarcade">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/roomweave/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/roomweave/main/docs/preview.webp" alt="Try Roomweave in your browser"></a>
+      <br><strong>Roomweave</strong><br>
+      Fit your own furniture into a 3D studio.<br>
+      <a href="https://jamesarslan.com/fun/roomweave/">Demo</a> · <a href="https://github.com/jamesarslan/roomweave">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/gatecraft/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/gatecraft/main/docs/preview.webp" alt="Try Gatecraft in your browser"></a>
+      <br><strong>Gatecraft</strong><br>
+      Draw a logic circuit or generate one from a truth table.<br>
+      <a href="https://jamesarslan.com/fun/gatecraft/">Demo</a> · <a href="https://github.com/jamesarslan/gatecraft">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/stringfield/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/stringfield/main/docs/preview.webp" alt="Try Stringfield in your browser"></a>
+      <br><strong>Stringfield</strong><br>
+      Tune a virtual zither and record a layered performance.<br>
+      <a href="https://jamesarslan.com/fun/stringfield/">Demo</a> · <a href="https://github.com/jamesarslan/stringfield">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://jamesarslan.com/fun/eonwild/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/eonwild/main/docs/preview.webp" alt="Try Eonwild in your browser"></a>
