@@ -27,11 +27,25 @@ I fine-tuned **Qwen4-35B-A3B** for tool use and tested it on my [RTX 5090 setup]
 - [**Pi Agent**](https://jamesarslan.com/qwen4-pi-agent) is the [recommended local model for Eva](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/recommended-local-model.md). Try a [standalone GGUF](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF) or load the [LoRA adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA).
 - [**FreeHand LoRA**](https://jamesarslan.com/qwen4-freehand-agent) targets Microsoft’s shell-based coding agent. In 89 of 96 paired runs, Qwen4 with [my adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA) ran faster than the base model.
 
-## Four apps you can self-host
+## Six apps you can self-host
 
-The demos save your work in your browser. Each app ships with a Rust server and a SQLite database for self-hosting.
+Try the demos in your browser or host them yourself. Eonwild and Photonfall run Rust through WebAssembly. The other four apps include a Rust server with SQLite storage.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/eonwild/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/eonwild/main/docs/preview.webp" alt="Try Eonwild in your browser"></a>
+      <br><strong>Eonwild</strong><br>
+      Evolve a species and replay the votes that shape its world.<br>
+      <a href="https://jamesarslan.com/fun/eonwild/">Demo</a> · <a href="https://github.com/jamesarslan/eonwild">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/photonfall/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/photonfall/main/docs/preview.webp" alt="Try Photonfall in your browser"></a>
+      <br><strong>Photonfall</strong><br>
+      Bend light around a black hole and export a print.<br>
+      <a href="https://jamesarslan.com/fun/photonfall/">Demo</a> · <a href="https://github.com/jamesarslan/photonfall">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://jamesarslan.com/fun/setwise/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/setwise/main/docs/preview.webp" alt="Try Setwise in your browser"></a>
