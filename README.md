@@ -70,8 +70,8 @@ The demos save your work in your browser. Each app ships with a Rust server and 
 
 In **Odysseus**, I fixed [file drops in Compare](https://github.com/odysseus-dev/odysseus/pull/818) and tool calls for [Gemini](https://github.com/odysseus-dev/odysseus/pull/837) and [Ollama](https://github.com/odysseus-dev/odysseus/pull/867). I also made it clear [when a fallback model answered](https://github.com/odysseus-dev/odysseus/pull/868).
 
-## Work with me
+## Open to discussions
 
-I’m open to applied AI research, architecture consulting and fractional CTO work across Europe. [Get in touch on LinkedIn](https://www.linkedin.com/in/james-arslan/).
+I enjoy comparing notes on local AI, coding agents and the engineering decisions behind them. [Connect on LinkedIn](https://www.linkedin.com/in/james-arslan/).
 
 <sub><a href="https://jamesarslan.com/llms.txt">Plain-text profile</a> · <a href="https://jamesarslan.com/projects.json">Project catalog (JSON)</a></sub>
