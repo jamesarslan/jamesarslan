@@ -1,58 +1,77 @@
-<h1 align="center">James Arslan</h1>
+<a href="https://jamesarslan.com/"><img src="assets/archipelago.svg" width="100%" alt="James Arslan’s portfolio"></a>
 
-<p align="center">
-  <strong>AI and full-stack software engineer · AI systems architect · CTO at Tagd</strong><br>
-  Stockholm, Sweden. I build agentic AI systems, local LLM set-ups and the platforms they run on.
-</p>
+# I build AI you can run yourself.
 
-<p align="center">
-  <a href="https://jamesarslan.com/">Website</a> ·
-  <a href="https://jamesarslan.com/resume">CV</a> ·
-  <a href="https://www.linkedin.com/in/james-arslan/">LinkedIn</a> ·
-  <a href="https://huggingface.co/jamesarslan">Hugging Face</a> ·
-  <a href="https://x.com/JamesArslanSwe">X</a>
-</p>
+I’m **James Arslan**, an AI architect and full-stack engineer in Stockholm, Sweden. As CTO at Tagd, I built a system that reads contracts and pulls out the terms people need to review. My open-source work focuses on running coding agents and language models on hardware you own.
 
-<p align="center">
-  <a href="https://jamesarslan.github.io/eva-agent-workspace/">
-    <img src="assets/eva-loop.webp" width="820" alt="Eva in 30 seconds: install it, approve an agent's risky step, watch a job pass its checks, choose the model order, approve from a phone">
-  </a>
-</p>
+[Portfolio](https://jamesarslan.com/) · [På svenska](https://jamesarslan.com/sv) · [CV](https://jamesarslan.com/resume) · [Hugging Face](https://huggingface.co/jamesarslan) · [LinkedIn](https://www.linkedin.com/in/james-arslan/) · [X](https://x.com/JamesArslanSwe)
 
-## Eva: a private AI workspace that runs on your own computer
+## Eva · Your own AI workspace
 
-[**Eva**](https://github.com/jamesarslan/eva-agent-workspace) is my main open-source project (MIT, written in Rust). It turns coding agents such as Claude Code and Codex into checked, repeatable jobs on machines you own.
+I built [**Eva**](https://github.com/jamesarslan/eva-agent-workspace) in Rust so you can run coding agents on your own machine. Start a bug fix with Codex or Claude Code in your browser. Close the tab while the tests run, then pick up the same session in your terminal.
 
-- **Each job runs in its own Git worktree** and must pass your project's own checks before it counts as done.
-- **Three safety levels.** At the default, Safe, agents plan and then stop and ask before anything risky. You answer in a browser or on your phone.
-- **Local models first**, in the order you set, with hosted models as a backup if you want one. Other machines join over plain SSH.
-- **One install that stays on your computer.** A daemon, a command line and a web interface, for Linux, macOS and Windows, plus a container image.
+For larger changes, Eva gives each job its own Git worktree. You get a branch to review, the results of your project’s checks and a record of what still needs testing. You decide what to push.
 
-[Project page](https://jamesarslan.github.io/eva-agent-workspace/) · [Download 0.11.0](https://github.com/jamesarslan/eva-agent-workspace/releases/latest) · [First steps](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/first-steps.md) · [How safety works](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/safety.md)
+[Download Eva](https://github.com/jamesarslan/eva-agent-workspace/releases/latest) · [First steps](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/first-steps.md) · [How approvals work](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/safety.md) · [Source](https://github.com/jamesarslan/eva-agent-workspace)
 
-## More open-source work
+<details>
+<summary>Watch Eva in 30 seconds</summary>
+<br>
+<a href="https://jamesarslan.com/eva"><img src="assets/eva-loop.webp" width="100%" alt="Eva walkthrough showing an approval, test results and model selection"></a>
+</details>
 
-| Project | What it is |
-|---|---|
-| [**Qwen4-35B-A3B-Pi-Agent**](https://jamesarslan.com/qwen4-pi-agent) | My fine-tune of Qwen4-35B-A3B for coding-agent work and tool calling (Apache-2.0), as [GGUF](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF) and [LoRA](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA). It is the [recommended local model for Eva](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/recommended-local-model.md). |
-| [**local-ai-coding-setup**](https://github.com/jamesarslan/local-ai-coding-setup) | A local LLM coding set-up on an RTX 5090 with `llama.cpp`: configuration, notes and measured inference speeds. |
-| [**Agent Workbench**](https://github.com/jamesarslan/local-agent-workbench) | The predecessor of Eva: a desktop app that pairs a model source with a coding-agent CLI per project folder (MIT). Development has moved to Eva. |
-| [**weatherstar-4000-showcase**](https://github.com/jamesarslan/weatherstar-4000-showcase) | A 1990s WeatherStar 4000 weather broadcast, built entirely with a local model. |
-| [**deskbridge-public**](https://github.com/jamesarslan/deskbridge-public) | Keyboard, mouse and clipboard sharing between Windows and Fedora/Linux, built on Deskflow (MIT). |
-| [**ai-memory-system**](https://github.com/jamesarslan/ai-memory-system) | An experiment in long-term memory for AI assistants: compression, embeddings and semantic retrieval. |
+## Local models for coding
 
-Merged upstream pull requests in [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus): [#818](https://github.com/odysseus-dev/odysseus/pull/818), [#837](https://github.com/odysseus-dev/odysseus/pull/837), [#867](https://github.com/odysseus-dev/odysseus/pull/867), [#868](https://github.com/odysseus-dev/odysseus/pull/868).
+I fine-tuned **Qwen4-35B-A3B** for tool use and tested it on my [RTX 5090 setup](https://github.com/jamesarslan/local-ai-coding-setup).
 
-## What I work on
+- [**Pi Agent**](https://jamesarslan.com/qwen4-pi-agent) is the [recommended local model for Eva](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/recommended-local-model.md). Try a [standalone GGUF](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF) or load the [LoRA adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA).
+- [**FreeHand LoRA**](https://jamesarslan.com/qwen4-freehand-agent) targets Microsoft’s shell-based coding agent. In 89 of 96 paired runs, Qwen4 with [my adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA) ran faster than the base model.
 
-- **Applied AI and LLM systems:** agentic workflows, LLM pipelines and document extraction, RAG, fine-tuning, evaluation harnesses (Terminal-Bench 2.1), local LLM serving (`llama.cpp`, Ollama, vLLM), MCP servers, multi-model routing and AI governance.
-- **Full-stack and platform engineering:** Java and Spring Boot, TypeScript, React, Node.js, Python, Rust, C#, PostgreSQL, RabbitMQ, AWS, Azure, Terraform, Kubernetes, Docker, CI/CD, BankID and zero-trust security.
-- **Leadership:** CTO at Tagd in Stockholm; engineering leadership and fractional CTO work, with 7 platforms shipped from zero to one across ERP, fintech, AI and communications.
+## Four apps you can self-host
 
-## Working together
+The demos save your work in your browser. Each app ships with a Rust server and a SQLite database for self-hosting.
 
-I am open to applied AI research collaborations, AI partnerships, senior AI and full-stack architecture work, and advisory engagements in Stockholm, across Sweden and in Europe. The quickest way to reach me is through [jamesarslan.com](https://jamesarslan.com/) or [LinkedIn](https://www.linkedin.com/in/james-arslan/).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/setwise/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/setwise/main/docs/preview.webp" alt="Try Setwise in your browser"></a>
+      <br><strong>Setwise</strong><br>
+      Track strength gains, workouts and meals.<br>
+      <a href="https://jamesarslan.com/fun/setwise/">Demo</a> · <a href="https://github.com/jamesarslan/setwise">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/shelfshift/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/shelfshift/main/docs/preview.webp" alt="Try Shelfshift in your browser"></a>
+      <br><strong>Shelfshift</strong><br>
+      Shelve your games in 3D and keep a play journal.<br>
+      <a href="https://jamesarslan.com/fun/shelfshift/">Demo</a> · <a href="https://github.com/jamesarslan/shelfshift">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/dialgarden/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/dialgarden/main/docs/preview.webp" alt="Try Dialgarden in your browser"></a>
+      <br><strong>Dialgarden</strong><br>
+      Mix eight sounds into a beat and save a WAV.<br>
+      <a href="https://jamesarslan.com/fun/dialgarden/">Demo</a> · <a href="https://github.com/jamesarslan/dialgarden">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jamesarslan.com/fun/plotloom/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/plotloom/main/docs/preview.webp" alt="Try Plotloom in your browser"></a>
+      <br><strong>Plotloom</strong><br>
+      Design a print and export it as SVG or PNG.<br>
+      <a href="https://jamesarslan.com/fun/plotloom/">Demo</a> · <a href="https://github.com/jamesarslan/plotloom">Source</a>
+    </td>
+  </tr>
+</table>
 
-*På svenska: jag är baserad i Stockholm och bygger agentiska AI-system, lokala språkmodeller och plattformar i produktion. Hör gärna av dig om AI-arkitektur, AI-agenter eller rådgivning.*
+## Other open-source work
 
-<sub>For language models: a plain-text summary of my work is at <a href="https://jamesarslan.com/llms.txt">jamesarslan.com/llms.txt</a>.</sub>
+- [**WeatherStar 4000**](https://github.com/jamesarslan/weatherstar-4000-showcase) recreates a 1990s weather broadcast. I built it with a local model and extended it with [Agent Workbench](https://github.com/jamesarslan/local-agent-workbench), Eva’s predecessor.
+- [**DeskBridge**](https://github.com/jamesarslan/deskbridge-public) lets a Windows PC and a Fedora machine share one keyboard, mouse and clipboard.
+- [**AI Memory System**](https://github.com/jamesarslan/ai-memory-system) explores how an assistant can recall past conversations using embeddings.
+
+In **Odysseus**, I fixed [file drops in Compare](https://github.com/odysseus-dev/odysseus/pull/818) and tool calls for [Gemini](https://github.com/odysseus-dev/odysseus/pull/837) and [Ollama](https://github.com/odysseus-dev/odysseus/pull/867). I also made it clear [when a fallback model answered](https://github.com/odysseus-dev/odysseus/pull/868).
+
+## Work with me
+
+I’m open to applied AI research, architecture consulting and fractional CTO work across Europe. [Get in touch on LinkedIn](https://www.linkedin.com/in/james-arslan/).
+
+<sub><a href="https://jamesarslan.com/llms.txt">Plain-text profile</a> · <a href="https://jamesarslan.com/projects.json">Project catalog (JSON)</a></sub>
