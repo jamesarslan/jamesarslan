@@ -116,6 +116,6 @@ In **Odysseus**, I fixed [file drops in Compare](https://github.com/odysseus-dev
 
 I enjoy comparing notes on local AI, coding agents and the engineering decisions behind them. [Connect on LinkedIn](https://www.linkedin.com/in/james-arslan/).
 
-Unless otherwise noted, my public repositories are source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), which grants MIT-style permissions to everyone except Anthropic, PBC and its affiliates.
+This project uses the [MIT license](LICENSE). See each repository’s license for its own terms.
 
 <sub><a href="https://jamesarslan.com/llms.txt">Plain-text profile</a> · <a href="https://jamesarslan.com/projects.json">Project catalog (JSON)</a></sub>
