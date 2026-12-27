@@ -1,121 +1,36 @@
 <a href="https://jamesarslan.com/"><img src="assets/archipelago.svg" width="100%" alt="James Arslan’s portfolio"></a>
 
-# I build AI you can run yourself.
+# James Arslan
 
-I’m **James Arslan**, an AI architect and full-stack engineer in Stockholm, Sweden. As CTO at Tagd, I built a system that reads contracts and pulls out the terms people need to review. My open-source work focuses on running coding agents and language models on hardware you own.
+I’m a software engineer in Stockholm and CTO at **Tagd**. I lead development of our contract software and helped build a service that flags terms for human review.
 
-[Portfolio](https://jamesarslan.com/) · [På svenska](https://jamesarslan.com/sv) · [CV](https://jamesarslan.com/resume) · [Hugging Face](https://huggingface.co/jamesarslan) · [LinkedIn](https://www.linkedin.com/in/james-arslan/) · [X](https://x.com/JamesArslanSwe)
+Previously, as CTO at **Alexum**, I led the team behind Alexum One, an ERP system for finance, logistics, workforce planning and analytics. Before moving to Sweden, I worked in studios and as a freelancer in web development, web design and graphic design.
 
-## Eva · Your own AI workspace
+[Portfolio in English](https://jamesarslan.com/) · [CV in English](https://jamesarslan.com/resume) · [Portfölj på svenska](https://jamesarslan.com/sv) · [CV på svenska](https://jamesarslan.com/sv/resume)
 
-I built [**Eva**](https://github.com/jamesarslan/eva-agent-workspace) in Rust so you can run coding agents on your own machine. Start a bug fix with Codex or Claude Code in your browser. Close the tab while the tests run, then pick up the same session in your terminal.
+## Eva and the one-cent bug
 
-For larger changes, Eva gives each job its own Git worktree. You get a branch to review, the results of your project’s checks and a record of what still needs testing. You decide what to push.
+I wrote [Eva](https://github.com/jamesarslan/eva-agent-workspace), an open-source coding agent in Rust for macOS, Windows and Linux.
 
-[Download Eva](https://github.com/jamesarslan/eva-agent-workspace/releases/latest) · [First steps](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/first-steps.md) · [How approvals work](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/safety.md) · [Source](https://github.com/jamesarslan/eva-agent-workspace)
+The demos show the [0.28.0 source preview](https://github.com/jamesarslan/eva-agent-workspace/tree/main). The [downloads are for 0.24.1](https://github.com/jamesarslan/eva-agent-workspace/releases/tag/v0.24.1).
 
-<details>
-<summary>Watch Eva in 30 seconds</summary>
-<br>
-<a href="https://jamesarslan.com/eva"><img src="assets/eva-loop.webp" width="100%" alt="Eva walkthrough showing an approval, test results and model selection"></a>
-</details>
+I asked a local model to fix a discount in a sample shop. All three tests passed, but the receipt was still a cent off.
 
-## Local models for coding
+Taking 5% off 1,010 cents leaves 959½ cents. The shop rounds half cents down. I ran a separate test with `eva run --check`. It expected **959 cents** and got **960**. Eva fed that result back to the model. The next fix passed.
 
-I fine-tuned **Qwen4-35B-A3B** for tool use and tested it on my [RTX 5090 setup](https://github.com/jamesarslan/local-ai-coding-setup).
+[Watch the fix · 36 s](https://jamesarslan.com/eva#film) · [Choose a model on another computer · 32 s](https://jamesarslan.com/eva#choose-a-machine)
 
-- [**Pi Agent**](https://jamesarslan.com/qwen4-pi-agent) is the [recommended local model for Eva](https://github.com/jamesarslan/eva-agent-workspace/blob/main/docs/recommended-local-model.md). Try a [standalone GGUF](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF) or load the [LoRA adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA).
-- [**FreeHand LoRA**](https://jamesarslan.com/qwen4-freehand-agent) targets Microsoft’s shell-based coding agent. In 89 of 96 paired runs, Qwen4 with [my adapter](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA) ran faster than the base model.
+<p align="center"><a href="https://jamesarslan.com/eva#terminal"><img src="assets/eva-check.png" width="550" alt="Shortened terminal excerpt. The first independent check fails. Eva edits price.js, then the same check passes."></a></p>
 
-## Ten apps you can self-host
+## Testing local models
 
-Try them in your browser without an account. Six run on any static host, including two simulations built with Rust and WebAssembly. The other four include a Rust server with SQLite for private storage.
+- [Qwen4 tool calls](https://jamesarslan.com/qwen4-pi-agent). I trained a 25.87 MiB adapter. On 1,820 BFCL v3 cases, I counted 203 errors with it and 443 without.
+- [Inkling on one RTX 5090](https://jamesarslan.com/inkling-rtx-5090). The first run passed 37 of 51 SWE-bench Pro V2 HARD tasks. Three more passed with the same patches after I restored missing test dependencies.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/rigarcade/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/rigarcade/main/docs/preview.webp" alt="Try Rigarcade in your browser"></a>
-      <br><strong>Rigarcade</strong><br>
-      Rank your collection and match players to gaming devices.<br>
-      <a href="https://jamesarslan.com/fun/rigarcade/">Demo</a> · <a href="https://github.com/jamesarslan/rigarcade">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/roomweave/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/roomweave/main/docs/preview.webp" alt="Try Roomweave in your browser"></a>
-      <br><strong>Roomweave</strong><br>
-      Fit your own furniture into a 3D studio.<br>
-      <a href="https://jamesarslan.com/fun/roomweave/">Demo</a> · <a href="https://github.com/jamesarslan/roomweave">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/gatecraft/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/gatecraft/main/docs/preview.webp" alt="Try Gatecraft in your browser"></a>
-      <br><strong>Gatecraft</strong><br>
-      Draw a logic circuit or generate one from a truth table.<br>
-      <a href="https://jamesarslan.com/fun/gatecraft/">Demo</a> · <a href="https://github.com/jamesarslan/gatecraft">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/stringfield/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/stringfield/main/docs/preview.webp" alt="Try Stringfield in your browser"></a>
-      <br><strong>Stringfield</strong><br>
-      Tune a virtual zither and record a layered performance.<br>
-      <a href="https://jamesarslan.com/fun/stringfield/">Demo</a> · <a href="https://github.com/jamesarslan/stringfield">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/eonwild/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/eonwild/main/docs/preview.webp" alt="Try Eonwild in your browser"></a>
-      <br><strong>Eonwild</strong><br>
-      Evolve a species and replay the votes that shape its world.<br>
-      <a href="https://jamesarslan.com/fun/eonwild/">Demo</a> · <a href="https://github.com/jamesarslan/eonwild">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/photonfall/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/photonfall/main/docs/preview.webp" alt="Try Photonfall in your browser"></a>
-      <br><strong>Photonfall</strong><br>
-      Bend light around a black hole and export a print.<br>
-      <a href="https://jamesarslan.com/fun/photonfall/">Demo</a> · <a href="https://github.com/jamesarslan/photonfall">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/setwise/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/setwise/main/docs/preview.webp" alt="Try Setwise in your browser"></a>
-      <br><strong>Setwise</strong><br>
-      Track strength gains, workouts and meals.<br>
-      <a href="https://jamesarslan.com/fun/setwise/">Demo</a> · <a href="https://github.com/jamesarslan/setwise">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/shelfshift/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/shelfshift/main/docs/preview.webp" alt="Try Shelfshift in your browser"></a>
-      <br><strong>Shelfshift</strong><br>
-      Shelve your games in 3D and keep a play journal.<br>
-      <a href="https://jamesarslan.com/fun/shelfshift/">Demo</a> · <a href="https://github.com/jamesarslan/shelfshift">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/dialgarden/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/dialgarden/main/docs/preview.webp" alt="Try Dialgarden in your browser"></a>
-      <br><strong>Dialgarden</strong><br>
-      Mix eight sounds into a beat and save a WAV.<br>
-      <a href="https://jamesarslan.com/fun/dialgarden/">Demo</a> · <a href="https://github.com/jamesarslan/dialgarden">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jamesarslan.com/fun/plotloom/"><img width="100%" src="https://raw.githubusercontent.com/jamesarslan/plotloom/main/docs/preview.webp" alt="Try Plotloom in your browser"></a>
-      <br><strong>Plotloom</strong><br>
-      Design a print and export it as SVG or PNG.<br>
-      <a href="https://jamesarslan.com/fun/plotloom/">Demo</a> · <a href="https://github.com/jamesarslan/plotloom">Source</a>
-    </td>
-  </tr>
-</table>
+The DUNNO Engine team used [pi20-bench](https://github.com/jamesarslan/pi20-bench), my set of 20 coding tasks, in a [300-run audit](https://github.com/lotar/dunno-engine/blob/main/CREDITS.md).
 
-## Other open-source work
+## Two games, one HTML file each
 
-- [**WeatherStar 4000**](https://github.com/jamesarslan/weatherstar-4000-showcase) recreates a 1990s weather broadcast. I built it with a local model and extended it with [Agent Workbench](https://github.com/jamesarslan/local-agent-workbench), Eva’s predecessor.
-- [**DeskBridge**](https://github.com/jamesarslan/deskbridge-public) lets a Windows PC and a Fedora machine share one keyboard, mouse and clipboard.
-- [**AI Memory System**](https://github.com/jamesarslan/ai-memory-system) explores how an assistant can recall past conversations using embeddings.
+[Fly over an island in Bytewing](https://jamesarslan.com/fun/bytewing/) or [face the Asylum Warden in Vesperfall](https://jamesarslan.com/fun/vesperfall/). Each runs offline and fits in under 100 KB.
 
-In **Odysseus**, I fixed [file drops in Compare](https://github.com/odysseus-dev/odysseus/pull/818) and tool calls for [Gemini](https://github.com/odysseus-dev/odysseus/pull/837) and [Ollama](https://github.com/odysseus-dev/odysseus/pull/867). I also made it clear [when a fallback model answered](https://github.com/odysseus-dev/odysseus/pull/868).
-
-## Open to discussions
-
-I enjoy comparing notes on local AI, coding agents and the engineering decisions behind them. [Connect on LinkedIn](https://www.linkedin.com/in/james-arslan/).
-
-This project uses the [MIT license](LICENSE). See each repository’s license for its own terms.
-
-<sub><a href="https://jamesarslan.com/llms.txt">Plain-text profile</a> · <a href="https://jamesarslan.com/projects.json">Project catalog (JSON)</a></sub>
+[Bytewing source](https://github.com/jamesarslan/bytewing) · [Vesperfall source](https://github.com/jamesarslan/vesperfall) · [More browser projects](https://jamesarslan.com/#fun-projects)
