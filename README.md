@@ -12,7 +12,7 @@ Previously, as CTO at **Alexum**, I led the team behind Alexum One, an ERP syste
 
 I wrote [Eva](https://github.com/jamesarslan/eva-agent-workspace), an open-source coding agent in Rust for macOS, Windows and Linux.
 
-The demos show the [0.28.0 source preview](https://github.com/jamesarslan/eva-agent-workspace/tree/main). The [downloads are for 0.24.1](https://github.com/jamesarslan/eva-agent-workspace/releases/tag/v0.24.1).
+[Download Eva 0.28.0 (public beta)](https://github.com/jamesarslan/eva-agent-workspace/releases/tag/v0.28.0) · [First steps](https://github.com/jamesarslan/eva-agent-workspace/blob/v0.28.0/docs/first-steps.md) · [Standalone terminal CLI](https://github.com/jamesarslan/eva-agent-cli)
 
 I asked a local model to fix a discount in a sample shop. All three tests passed, but the receipt was still a cent off.
 
