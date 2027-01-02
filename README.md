@@ -8,15 +8,15 @@ Previously, as CTO at **Alexum**, I led the team behind Alexum One, an ERP syste
 
 [Portfolio in English](https://jamesarslan.com/) · [CV in English](https://jamesarslan.com/resume) · [Portfölj på svenska](https://jamesarslan.com/sv) · [CV på svenska](https://jamesarslan.com/sv/resume)
 
-## Eva and the one-cent bug
+## Eva · A coding agent you can check
 
-I wrote [Eva](https://github.com/jamesarslan/eva-agent-workspace), an open-source coding agent in Rust for macOS, Windows and Linux.
+I built [Eva](https://github.com/jamesarslan/eva-agent-workspace) in Rust for macOS, Windows and Linux. I wanted my test, not the model, to tell me when a bug was fixed.
 
-[Download Eva 0.28.2 (public beta)](https://github.com/jamesarslan/eva-agent-workspace/releases/tag/v0.28.2) · [First steps](https://github.com/jamesarslan/eva-agent-workspace/blob/v0.28.2/docs/first-steps.md) · [Standalone terminal CLI](https://github.com/jamesarslan/eva-agent-cli)
+[Download the latest public beta](https://github.com/jamesarslan/eva-agent-workspace/releases/latest) · [First steps](https://jamesarslan.github.io/eva-agent-workspace/docs/first-steps/) · [Standalone terminal CLI](https://github.com/jamesarslan/eva-agent-cli)
 
-I asked a local model to fix a discount in a sample shop. All three tests passed, but the receipt was still a cent off.
+**One session, one decision.** I can ask Eva to read a project without changing it, then start a separate session for the fix. Granting full access to that session doesn’t change the project defaults. [See how Work handles access](https://jamesarslan.github.io/eva-agent-workspace/#new).
 
-Taking 5% off 1,010 cents leaves 959½ cents. The shop rounds half cents down. I ran a separate test with `eva run --check`. It expected **959 cents** and got **960**. Eva fed that result back to the model. The next fix passed.
+**The one-cent bug.** I asked a local model to fix a discount in a sample shop. All three project tests passed. But 5% off 1,010 cents leaves 959½, and this shop rounds half cents down. My separate `eva run --check` test expected **959 cents** and got **960**. Eva gave the failure back to the model. The next fix passed.
 
 [Watch the fix · 36 s](https://jamesarslan.com/eva#film) · [Choose a model on another computer · 32 s](https://jamesarslan.com/eva#choose-a-machine)
 
